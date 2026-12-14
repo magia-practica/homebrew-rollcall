@@ -8,12 +8,12 @@ brew trust magia-practica/tap
 brew install --cask magia-practica/tap/roll-call
 ```
 
-Already installed from here? `brew update` moves it over if you trust
-`magia-practica/tap`. If Homebrew says it isn't trusted, run:
+Already installed from here? `brew update` moves it over by itself if you
+trust the shared tap. Otherwise it says so and gives these two lines to run:
 
 ```sh
-brew tap magia-practica/tap
-brew trust magia-practica/tap
-brew reinstall --cask roll-call
-brew untap magia-practica/rollcall
+brew trust --cask magia-practica/tap/roll-call
+brew reinstall --cask magia-practica/tap/roll-call
 ```
+
+Then `brew untap magia-practica/rollcall` removes this old tap.
