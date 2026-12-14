@@ -1,14 +1,19 @@
-# Homebrew tap for Roll Call
+# Moved: Roll Call is now in magia-practica/tap
 
-[Roll Call](https://magia-practica.github.io/rollcall/) sees, names and wakes the devices on your network.
+This tap is no longer updated and will be removed. Roll Call's cask now lives in
+the shared [magia-practica/tap](https://github.com/magia-practica/homebrew-tap).
 
 ```sh
-brew trust magia-practica/rollcall
-brew install --cask magia-practica/rollcall/roll-call
+brew trust magia-practica/tap
+brew install --cask magia-practica/tap/roll-call
 ```
 
-Homebrew asks you to trust a tap before installing from it; the first line does that. On a Homebrew older than 7, which has no `brew trust`, run only the second line.
+Already installed from here? `brew update` moves it over if you trust
+`magia-practica/tap`. If Homebrew says it isn't trusted, run:
 
-`brew upgrade` keeps it up to date. To remove it, `brew uninstall --cask roll-call`, or add `--zap` to remove your saved names and notes too.
-
-The cask is updated automatically when a new version is released.
+```sh
+brew tap magia-practica/tap
+brew trust magia-practica/tap
+brew reinstall --cask roll-call
+brew untap magia-practica/rollcall
+```
